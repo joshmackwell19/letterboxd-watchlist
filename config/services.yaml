@@ -12,6 +12,7 @@ global:
     - "Plex Channel"
     - "BFI Player"
     - "Curzon"
+    - "HBO Max"
 
 countries:
   AU:
